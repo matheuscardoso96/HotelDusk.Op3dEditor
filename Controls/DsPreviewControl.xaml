@@ -1,0 +1,32 @@
+<UserControl
+    x:Class="HotelDusk.Op3dEditor.Controls.DsPreviewControl"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid RowDefinitions="*,Auto">
+        <Border
+            Grid.Row="0"
+            Background="Black"
+            BorderBrush="{ThemeResource DividerStrokeColorDefaultBrush}"
+            BorderThickness="1"
+            CornerRadius="6"
+            Padding="8">
+            <Viewbox Stretch="Uniform">
+                <Grid x:Name="RotationHost"
+                      Width="192"
+                      Height="256">
+                    <Canvas x:Name="ScreenCanvas"
+                            Width="192"
+                            Height="256"
+                            Background="#202020"/>
+                </Grid>
+            </Viewbox>
+        </Border>
+
+        <TextBlock
+            x:Name="FrameText"
+            Grid.Row="1"
+            Margin="0,8,0,0"
+            Foreground="{ThemeResource TextFillColorSecondaryBrush}"/>
+    </Grid>
+</UserControl>

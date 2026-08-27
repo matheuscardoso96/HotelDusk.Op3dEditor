@@ -1,0 +1,8 @@
+<Window
+    x:Class="HotelDusk.Op3dEditor.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:pages="using:HotelDusk.Op3dEditor.Views"
+    Title="Hotel Dusk OP3D Animation Editor">
+    <pages:Op3dEditorPage/>
+</Window>

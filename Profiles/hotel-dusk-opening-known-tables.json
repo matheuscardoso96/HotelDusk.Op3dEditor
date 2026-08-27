@@ -1,0 +1,49 @@
+{
+  "arm9Base": "0x02004000",
+  "extendedRevealPatch": {
+    "maxReveals": 16,
+    "hookAddress": "0x020ADA8C",
+    "stubAddress": "0x020F4F14",
+    "encoding": {
+      "original": "segmentCount <= 8 => 8 x s16 cuts at +0x10",
+      "extended": "segmentCount > 8 => 16 x u8 cuts at +0x10"
+    },
+    "timingEncoding": {
+      "offset": "+0x0A",
+      "lowByte": "revealInterval (1..255)",
+      "highByte": "startDelay (0..255)",
+      "compatibility": "original entries have startDelay=0"
+    },
+    "renderTimingHook": "0x020ADA40",
+    "leftTimingHook": "0x020AD878",
+    "rightTimingHook": "0x020AD8C8",
+    "timingStub": "0x020F4228"
+  },
+  "tables": [
+    {
+      "name": "Opening 01 - Right",
+      "runtimeAddress": "0x020E23CC",
+      "entryCount": 2
+    },
+    {
+      "name": "Opening 01 - Left",
+      "runtimeAddress": "0x020E240C",
+      "entryCount": 4
+    },
+    {
+      "name": "Opening 05 - Right",
+      "runtimeAddress": "0x020E234C",
+      "entryCount": 2
+    },
+    {
+      "name": "Opening 09 - Right",
+      "runtimeAddress": "0x020E238C",
+      "entryCount": 2
+    },
+    {
+      "name": "Opening 05/09 - Left",
+      "runtimeAddress": "0x020E248C",
+      "entryCount": 4
+    }
+  ]
+}
